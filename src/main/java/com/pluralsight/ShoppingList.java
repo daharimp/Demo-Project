@@ -11,7 +11,7 @@ public class ShoppingList {
         System.out.println("Lemon");
         System.out.println("Papaya");
         System.out.println("Grass");
-        System.out.println("Tonka Trucks");
+        System.out.println("Tonka Truck");
 
 
         System.out.println("Now here come my 2 favorite movies");
